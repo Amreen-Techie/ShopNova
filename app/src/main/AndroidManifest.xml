@@ -33,6 +33,15 @@
             android:exported="true"/>
         <activity android:name=".SearchActivity"
             android:exported="true"/>
+
+        <service
+            android:name="com.pkg.service.OrderTrackingService"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+
+       <!-- <activity
+            android:name="com.pkg.shopnova.OrderDetailsActivity"
+            android:exported="false" />-->
     </application>
 
 </manifest>
